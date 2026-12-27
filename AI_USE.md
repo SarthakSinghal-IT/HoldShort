@@ -1,0 +1,1 @@
+ChatGPT Codex inspected the supplied files, developed and executed the Python reconstruction, checked the case overlap, strict clock test and capacity assertions, compared policies and drafted the audit. The starter data and analyst cells come from the organizers. No human verification is claimed. Reviewers can reproduce the evidence with Run All.

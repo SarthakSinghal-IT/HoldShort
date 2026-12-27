@@ -1,0 +1,10 @@
+{
+  "risk_floor": 0.6,
+  "cap": 0.3,
+  "reset": "local month",
+  "order": [
+    "UTC timestamp",
+    "airport"
+  ],
+  "rule": "risk >= max(.04,risk_floor - .012*max(0,.28*(j-1)-used)) and used < floor(.3*j) for one-based row j"
+}
